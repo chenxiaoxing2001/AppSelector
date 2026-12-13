@@ -1,0 +1,12 @@
+.DS_Store
+._*
+*.app/
+*.dmg
+*.zip
+.build*/
+build/
+DerivedData/
+*.o
+.env*
+*.p12
+*.key
